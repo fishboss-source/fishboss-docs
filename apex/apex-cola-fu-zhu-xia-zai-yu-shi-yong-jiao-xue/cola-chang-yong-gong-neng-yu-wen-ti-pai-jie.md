@@ -158,6 +158,20 @@
 
 </details>
 
+#### 1. 注入時出現 Windows Hello PIN 錯誤
+
+解決方式：到 Windows「設定」→「帳戶」→「登入選項」→「PIN（Windows Hello）」選擇「移除」，或改用本機帳戶登入。移除 PIN 前，請先確認您可以用帳戶密碼登入 Windows
+
+<figure><img src="../../.gitbook/assets/image (713).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/image (714).png" alt=""><figcaption></figcaption></figure>
+
+#### 2. 出現「Secure Boot is enabled」
+
+請自己去bios把安全開機關了
+
+<figure><img src="../../.gitbook/assets/image (715).png" alt=""><figcaption></figcaption></figure>
+
 ***
 
 ## 三、問題還是沒解決？
