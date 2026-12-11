@@ -94,7 +94,7 @@ CS2的FACEIT反作弊，5E完美平台反作弊\
 
 <div align="left"><figure><img src="../../.gitbook/assets/螢幕擷取畫面 2026-11-25 094257.png" alt=""><figcaption></figcaption></figure></div>
 
-### <a href="../../instruction/faq/fix-driver-loading-failed-1.md" target="_blank"><mark style="color:$primary;background-color:$primary;">驅動載入失敗解決指南</mark></a><mark style="color:$primary;background-color:$primary;">)</mark>
+### <a href="../../instruction/faq/fix-driver-loading-failed-2026.md" target="_blank"><mark style="color:$primary;background-color:$primary;">驅動載入失敗解決指南</mark></a><mark style="color:$primary;background-color:$primary;">)</mark>
 
 ### <mark style="background-color:$primary;">哪些情況需要聯絡客服？</mark>
 

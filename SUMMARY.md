@@ -17,7 +17,7 @@
   * [地區設定(簡體)](instruction/faq/changelanguage.md)
   * [停用GPU硬體加速](instruction/faq/ting-yong-gpu-ying-ti-jia-su.md)
   * [修復驅動載入失敗問題](instruction/faq/fix-driver-loading-failed.md)
-  * [驅動載入失敗解決指南](instruction/faq/fix-driver-loading-failed-1.md)
+  * [驅動載入失敗解決指南](instruction/faq/fix-driver-loading-failed-2026.md)
   * [HyperV報錯 關閉VBS教學](instruction/faq/hyperv-bao-cuo-guan-bi-vbs-jiao-xue.md)
   * [停用GameBar + 遊戲模式](instruction/faq/ting-yong-gamebar-+-you-xi-mo-shi.md)
   * [其他啟動/無效問題(詳細方法)](instruction/faq/qi-ta-qi-dong-wu-xiao-wen-ti-xiang-xi-fang-fa.md)
