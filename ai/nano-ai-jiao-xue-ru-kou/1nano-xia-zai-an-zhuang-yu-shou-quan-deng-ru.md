@@ -26,6 +26,8 @@
 
 <div align="left"><figure><img src="../../.gitbook/assets/image (707).png" alt=""><figcaption></figcaption></figure></div>
 
+### 不太會調整的話請<mark style="color:$danger;">使用預設參數</mark>即可
+
 ### 如果不小心動到的話下面是預設參數，按照下方參數調整回來即可
 
 <figure><img src="../../.gitbook/assets/image (711).png" alt=""><figcaption></figcaption></figure>
