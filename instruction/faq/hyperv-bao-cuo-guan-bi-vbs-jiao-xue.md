@@ -20,11 +20,11 @@
 
 #### <mark style="background-color:$success;">方法一</mark>:
 
-#### 打開電腦，點擊 “開始”，然後點擊 “設置”。 導航至 “帳號”，在接下來的界面中點擊左側的 “登錄選項”。 選擇 Windows Hello PIN，然後點擊 “移除”。 這時候 Microsoft 會要求你確認是不是真的要移除你的PIN碼，請再一次點擊 “移除”，這樣就完成了
+#### 打開電腦，點擊 <mark style="background-color:blue;">“開始”</mark>，然後點擊 <mark style="background-color:blue;">“設置”</mark>。 導航至 <mark style="background-color:blue;">“帳號”</mark>，在接下來的界面中點擊左側的 <mark style="background-color:blue;">“登錄選項”</mark>。 選擇 <mark style="background-color:blue;">Windows Hello PIN</mark>，然後點擊 <mark style="background-color:blue;">“移除”</mark>。 這時候 Microsoft 會要求你確認是不是真的要移除你的PIN碼，請再一次點擊 <mark style="background-color:blue;">“移除”</mark>，這樣就完成了
 
 #### <mark style="background-color:$success;">方法二</mark>:
 
-#### 按 Windows 鍵 + R ，跳出視窗後輸入 gpedit.msc並按 Enter 導航至：計算配置 > 管理模板 > Windows 組件 > Windows Hello for Business 在右側點擊 “使用 Windows Hello for Business 策略”。 點選 “禁用” 後，點擊 “OK”
+#### 按 <mark style="background-color:blue;">Windows 鍵 + R</mark> ，跳出視窗後<mark style="background-color:blue;">輸入 gpedit.msc並按 Enter</mark> 導航至：計算配置 > 管理模板 > Windows 組件 > Windows Hello for Business 在右側點擊 <mark style="background-color:blue;">“使用 Windows Hello for Business 策略”</mark>。 點選 <mark style="background-color:blue;">“禁用”</mark> 後，點擊 <mark style="background-color:blue;">“OK”</mark>
 
 ## 2.關閉Bitlocker
 

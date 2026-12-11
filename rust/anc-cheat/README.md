@@ -32,6 +32,50 @@
 
 ### 做完後，請繼續往下看
 
+### 以上設置完成後<mark style="color:$danger;">須重新啟動</mark>電腦
+
+### 3.安裝Discord
+
+#### 首先下載Discord並登入([點我下載](https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable\&platform=win\&arch=x64))
+
+#### 若出現<mark style="color:$danger;">無菜單介面問題</mark>，請下載Canary版本([點我下載](https://canary.discord.com/))
+
+<div align="left"><figure><img src="../../.gitbook/assets/image (701).png" alt=""><figcaption></figcaption></figure></div>
+
+#### 接下來到介面左下方，點擊齒輪
+
+<div align="left"><figure><img src="../../.gitbook/assets/image (702).png" alt=""><figcaption></figcaption></figure></div>
+
+#### 左側列表滑到最下面找到遊戲崁入介面，點進去
+
+<div align="left"><figure><img src="../../.gitbook/assets/image (703).png" alt=""><figcaption></figcaption></figure></div>
+
+#### 將下圖兩個選項都打開
+
+<div align="left"><figure><img src="../../.gitbook/assets/image (706).png" alt=""><figcaption></figcaption></figure></div>
+
+### 4.安裝Steelseries-GG([點我安裝](https://tw.steelseries.com/gg/downloads/gg/latest/windows))
+
+#### 搜尋關鍵字SteelSeries GG後打開軟體，創建GG帳號並登入
+
+<div align="left"><figure><img src="../../.gitbook/assets/image (724).png" alt=""><figcaption></figcaption></figure></div>
+
+#### 設置 > 通用 > \[聲納(Sonar)] 啟用此功能
+
+<div align="left"><figure><img src="../../.gitbook/assets/image (728).png" alt=""><figcaption></figcaption></figure></div>
+
+<div align="left"><figure><img src="../../.gitbook/assets/image (729).png" alt=""><figcaption></figcaption></figure></div>
+
+<div align="left"><figure><img src="../../.gitbook/assets/image (730).png" alt=""><figcaption></figcaption></figure></div>
+
+#### 設置 > SONAR  > 快捷鍵分頁(左排列表往下滑動即可找到)
+
+<div align="left"><figure><img src="../../.gitbook/assets/image (731).png" alt=""><figcaption></figcaption></figure></div>
+
+#### \[主控- 上調音量]熱鍵設定改為<mark style="color:$danger;">F7鍵</mark>並按ENTER完成設定
+
+<div align="left"><figure><img src="../../.gitbook/assets/image (732).png" alt=""><figcaption></figcaption></figure></div>
+
 ***
 
 ## 二、安裝輔助

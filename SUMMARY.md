@@ -22,6 +22,10 @@
   * [其他啟動/無效問題(詳細方法)](instruction/faq/qi-ta-qi-dong-wu-xiao-wen-ti-xiang-xi-fang-fa.md)
   * [WinRAR 安裝與解壓縮教學](instruction/faq/how-to-use-winrar.md)
 
+## PUBG
+
+* [\[PUBG\] ANC 輔助 | 高穩驅動款](pubg/pubg-anc-fu-zhu-gao-wen-qu-dong-kuan.md)
+
 ## AI自瞄 <a href="#ai" id="ai"></a>
 
 * [NANO AI 教學入口](ai/nano-ai-jiao-xue-ru-kou/README.md)
@@ -95,6 +99,10 @@
   * [AMD顯卡 前置作業](rust/anc-cheat/amd-xian-ka-qian-zhi-zuo-ye.md)
 * [\[RUST\] PJE(CHUD)輔助](rust/rust-pjechud-fu-zhu.md)
 * [\[RUST\] KR輔助](rust/rust-kr-fu-zhu.md)
+
+## OW 鬥陣特工
+
+* [\[ＯＷ\] ANC 輔助 | 高穩驅動款](ow-dou-zhen-te-gong/anc-fu-zhu-gao-wen-qu-dong-kuan.md)
 
 ## battlefield 戰地風雲系列 <a href="#battlefield" id="battlefield"></a>
 
