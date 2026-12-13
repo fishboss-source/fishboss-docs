@@ -22,6 +22,7 @@
   * [停用GameBar + 遊戲模式](instruction/faq/ting-yong-gamebar-+-you-xi-mo-shi.md)
   * [其他啟動/無效問題(詳細方法)](instruction/faq/qi-ta-qi-dong-wu-xiao-wen-ti-xiang-xi-fang-fa.md)
   * [WinRAR 安裝與解壓縮教學](instruction/faq/how-to-use-winrar.md)
+  * [遠端協助教學｜AskLink](instruction/faq/remote-help.md)
 
 ## PUBG
 
