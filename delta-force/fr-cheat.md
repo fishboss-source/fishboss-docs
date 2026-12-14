@@ -70,7 +70,7 @@
 
 </details>
 
-### <mark style="background-color:$success;">三角洲FR輔助下載</mark>： <a href="https://mega.nz/folder/HVUASR6K#auqMr1B8eStuSdiqsabdnA" class="button primary" data-icon="desktop-arrow-down">點我前往下載</a>
+### <mark style="background-color:$success;">三角洲FR輔助下載</mark>： <a href="https://mega.nz/folder/jLZV0CYK#lTrhPP6OQsn0HViPMvTc9w" class="button primary" data-icon="desktop-arrow-down">點我前往下載</a>
 
 #### 以上都做完後對下載的exe文件右鍵，點擊<mark style="color:$danger;">加入壓縮檔案(zip/7z都可)</mark>
 

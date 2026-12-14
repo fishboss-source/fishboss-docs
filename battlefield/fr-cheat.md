@@ -14,7 +14,7 @@ description: 教學請往下看
 
 ## 第一步：下載輔助檔案
 
-#### 載點：[點我前往](https://mega.nz/folder/SR9BBTAB#f3zC1q8hBFKYShxG3cjHug)
+#### 載點：[點我前往](https://mega.nz/folder/ve40jSqa#ADEBXYpGRa489BVyWqOkqA)
 
 
 

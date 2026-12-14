@@ -34,7 +34,7 @@ description: 教學請往下看
 
 關閉Bios功能:[https://www.asus.com/tw/support/FAQ/1044641/](https://www.asus.com/tw/support/FAQ/1044641/)
 
-### 3.下載輔助並按照下面影片操作([輔助載點](https://mega.nz/folder/ORsFGQDT#nOKWTNSs97e42MbQhuIoSg/folder/fI0DHKRJ))
+### 3.下載輔助並按照下面影片操作([輔助載點](https://mega.nz/folder/yeYlQIwb#7W_4XSkKwmE6SYe59owkEg))
 
 {% hint style="danger" %}
 **記住，這邊要關閉，**<mark style="background-color:red;">**請反著影片做**</mark>**(影片是教如何開啟)**
