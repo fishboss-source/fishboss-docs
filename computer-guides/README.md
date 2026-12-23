@@ -10,6 +10,7 @@ description: Windows 電腦設定、BIOS、驅動程式、網路與常用工具�
 * [如何查看 Windows 磁碟剩餘空間？](windows-storage.md)
 * [如何查看顯示卡型號與驅動版本？](windows-gpu-model.md)
 * [Windows 系統還原與建立還原點教學](windows-system-restore.md)
+* [Windows 地區設定（簡體中文）](../instruction/faq/changelanguage.md)
 
 ## BIOS／UEFI 與電腦安全
 

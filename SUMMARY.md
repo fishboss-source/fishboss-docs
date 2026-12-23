@@ -14,7 +14,7 @@
 * [常見問題(FAQ)](instruction/faq/README.md)
   * [虛擬化技術(VT)與HyperV技術](instruction/faq/xu-ni-hua-ji-shu-vt-yu-hyperv-ji-shu.md)
   * [TPM關閉教學](instruction/faq/tpm-guan-bi-jiao-xue.md)
-  * [地區設定(簡體)](instruction/faq/changelanguage.md)
+  * [Windows 地區設定（簡體中文）](instruction/faq/changelanguage.md)
   * [停用GPU硬體加速](instruction/faq/ting-yong-gpu-ying-ti-jia-su.md)
   * [修復驅動載入失敗問題](instruction/faq/fix-driver-loading-failed.md)
   * [驅動載入失敗解決指南](instruction/faq/fix-driver-loading-failed-2026.md)
