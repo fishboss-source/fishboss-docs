@@ -20,7 +20,7 @@
 
 至少開過1次遊戲的定義：<mark style="color:$danger;">打開遊戲到大廳過</mark>&#x20;
 
-視窗化的定義：遊戲設置為【<mark style="color:$danger;">無邊框 / 視窗化</mark>】&#x20;
+遊戲顯示模式：全螢幕視窗化（無邊框視窗／Windowed fullscreen 或 Borderless window）。
 
 沒有開過遊戲就先開FR輔助：會導致遊戲損毀 （<mark style="color:$danger;">需重開機 + 移除遊戲 + 重新啟動器，然後重裝遊戲</mark>）
 
@@ -93,7 +93,7 @@
 ### <mark style="color:$danger;">!!!注意事項:</mark>
 
 * #### 成功後直接打開遊戲，請<mark style="color:$danger;">不要再次開輔助</mark>，否則造成封號
-* #### 進入遊戲大廳等待歐約30秒，<mark style="background-color:$primary;">使用DEL鍵/INS鍵叫出菜單</mark>
+* #### 進入遊戲大廳等待歐約30秒，<mark style="background-color:$primary;">使用 DEL 鍵開啟菜單</mark>
 * #### 只要<mark style="color:$danger;">沒重啟電腦</mark>都不用重開輔助
 * #### 遊戲可以退出，再次啟動仍有效果
 

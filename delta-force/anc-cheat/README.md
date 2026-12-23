@@ -69,7 +69,7 @@
 ### 1. 下載輔助
 
 1. 去官網下載輔助檔案 [點我前往](https://cn.undetect.net/download/loader) 。
-2. 右鍵管理員身分開啟輔助並且輸入卡密
+2. 右鍵管理員身分開啟輔助並且輸入卡密，登入畫面點擊 `Log in`。
 
 > 每次開啟輔助，他會下載最新版檔案，並且隨機更改檔案名稱(亂碼)，建議創一個資料夾放輔助檔案，以免找不到。\
 > ![](<../../.gitbook/assets/image (199).png>)
@@ -108,7 +108,9 @@
 ## 三、功能說明
 
 {% hint style="success" %}
-### 菜單按鍵：INS鍵 語言更改：可以選成中文 遊戲視窗：必須設置為 視窗化 / 無邊框
+* 菜單按鍵：`INS`（Insert）。
+* 語言：點擊設定（Settings），將 English 改成 Chinese。
+* 遊戲視窗：全螢幕視窗化（無邊框視窗）。
 {% endhint %}
 
 <div align="left"><figure><img src="../../.gitbook/assets/image (533).png" alt="" width="563"><figcaption></figcaption></figure></div>
