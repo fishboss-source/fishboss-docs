@@ -97,14 +97,16 @@
 * #### 只要<mark style="color:$danger;">沒重啟電腦</mark>都不用重開輔助
 * #### 遊戲可以退出，再次啟動仍有效果
 
-### 4.菜單功能提醒
+## 三、功能說明
+
+### 菜單功能提醒
 
 * #### Aimbot Type (自瞄類型): Vectored（磁吸），Silent(追蹤)
 * #### AI人機透視顏色可以修改，到Color頁往下滑，選擇Al enermy
 * #### 如果子彈追蹤沒有效果，可嘗試更換槍枝
 * #### <mark style="color:$danger;">連跳/子彈無擴散為風險功能，盡量避免使用!</mark>
 
-## 三、疑難排解
+## 四、常見問題
 
 ### 1.卡號輸入無效/無限輸入卡號
 
@@ -154,3 +156,7 @@
 1.只要電腦沒有重啟，效果都會在(<mark style="color:$danger;">關閉輔助=重啟電腦</mark>)
 
 2.如果輔助菜單叫不出來，嘗試<mark style="color:$danger;">更新Windows</mark>版本
+
+## 五、取得協助
+
+[魚老闆官方 Discord 客服](https://discord.gg/PwTKZGyAcA)

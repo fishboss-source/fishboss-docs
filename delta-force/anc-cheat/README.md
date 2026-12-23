@@ -115,13 +115,17 @@
 
 ***
 
-## 輔助菜單翻譯
+## 三、功能說明
+
+### 菜單按鍵：INS鍵 語言更改：可以選成中文 遊戲視窗：必須設置為 視窗化 / 無邊框
+
+### 輔助菜單翻譯
 
 <figure><img src="../../.gitbook/assets/delta-anc-菜單.jpg" alt=""><figcaption></figcaption></figure>
 
 ***
 
-## 三、疑難排解
+## 四、常見問題
 
 ### 輔助無法啟動
 
@@ -148,6 +152,6 @@
 
 ***
 
-## 聯繫我們
+## 五、取得協助
 
 如有疑問，請聯繫：[官方Discord群](https://discord.com/invite/PwTKZGyAcA)
