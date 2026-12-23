@@ -105,6 +105,8 @@
 8. 好了，輔助裝好了，開一把去爽吧!
 9. 如果程序(副檔名)變成.com，請直接雙擊啟動輔助
 
+## 三、功能說明
+
 {% hint style="success" %}
 ### 菜單按鍵：INS鍵 語言更改：可以選成中文 遊戲視窗：必須設置為 視窗化 / 無邊框
 {% endhint %}
@@ -113,13 +115,13 @@
 
 ***
 
-## 輔助菜單改中文
+### 輔助菜單改中文
 
 <div align="left"><figure><img src="../.gitbook/assets/image (712).png" alt=""><figcaption></figcaption></figure></div>
 
 ***
 
-## 三、疑難排解
+## 四、常見問題
 
 ### 輔助無法啟動
 
@@ -146,6 +148,6 @@
 
 ***
 
-## 聯繫我們
+## 五、取得協助
 
 如有疑問，請聯繫：[官方Discord群](https://discord.com/invite/PwTKZGyAcA)

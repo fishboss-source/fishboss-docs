@@ -7,15 +7,19 @@ hidden: true
 
 
 
-## <mark style="color:yellow;">請先確認已經做過</mark> [..](../../ "mention")，確認完畢後，依照下面流程打開輔助
+## 一、前置作業
 
-## 第一步：下載輔助檔案
+<mark style="color:yellow;">請先確認已經做過</mark> [..](../../ "mention")，確認完畢後，依照下面流程打開輔助
+
+## 二、安裝輔助
+
+### 第一步：下載輔助檔案
 
 #### 載點：[https://reurl.cc/RyqG9z](https://mega.nz/folder/yRsWyI7b#YR0_Z6Xxl1HoI9Z22n62Nw)
 
 ###
 
-## 第二步：開啟輔助檔案
+### 第二步：開啟輔助檔案
 
 ### <mark style="background-color:green;">A版</mark> : 輔助優化較差，電腦<mark style="background-color:yellow;">開啟成功率高</mark>。(無過機碼)&#x20;
 
@@ -35,7 +39,7 @@ hidden: true
 <mark style="color:red;background-color:yellow;">**遊戲使用輔助後，只要電腦沒重啟，遊戲重開效果還在。**</mark> \ <mark style="color:red;background-color:yellow;">**不要使用輔助的話，請重啟電腦就可以關閉輔助成功喔！**</mark>
 {% endhint %}
 
-## <mark style="color:yellow;">**下方是卡密激活成功的樣子**</mark>
+### <mark style="color:yellow;">**下方是卡密激活成功的樣子**</mark>
 
 > ### **之後電腦會自動重開機，開機完直接開遊戲就好**
 
@@ -45,6 +49,12 @@ hidden: true
 
 {% embed url="https://youtu.be/WLz3_uVoeWg" %}
 
-## 輔助介面翻譯圖
+## 三、功能說明
+
+### 輔助介面翻譯圖
 
 <figure><img src="../../.gitbook/assets/MENU.png" alt=""><figcaption></figcaption></figure>
+
+## 四、取得協助
+
+[魚老闆官方 Discord 客服](https://discord.gg/PwTKZGyAcA)

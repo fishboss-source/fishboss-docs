@@ -10,15 +10,19 @@ description: 教學請往下看
 
 ***
 
-## <mark style="color:yellow;">請先確認已經做過</mark> [..](../ "mention")，確認完畢後，依照下面流程打開輔助
+## 一、前置作業
 
-## 第一步：下載輔助檔案
+<mark style="color:yellow;">請先確認已經做過</mark> [..](../ "mention")，確認完畢後，依照下面流程打開輔助
+
+## 二、安裝輔助
+
+### 第一步：下載輔助檔案
 
 #### 載點：[點我前往](https://mega.nz/folder/ve40jSqa#ADEBXYpGRa489BVyWqOkqA)
 
 
 
-## 第二步：開啟輔助檔案
+### 第二步：開啟輔助檔案
 
 ### 請看下方操作，版本不同可能有不同開啟方式，但大多操作皆相同
 
@@ -32,7 +36,7 @@ description: 教學請往下看
 <mark style="color:red;background-color:yellow;">**遊戲使用輔助後，只要電腦沒重啟，遊戲重開效果還在。**</mark> \ <mark style="color:red;background-color:yellow;">**不要使用輔助的話，請重啟電腦就可以關閉輔助成功喔！**</mark>
 {% endhint %}
 
-## <mark style="color:yellow;">**下方是卡密激活成功的樣子**</mark>
+### <mark style="color:yellow;">**下方是卡密激活成功的樣子**</mark>
 
 > ### **之後電腦會自動重開機，開機完直接開遊戲就好**
 
@@ -40,13 +44,15 @@ description: 教學請往下看
 
 {% embed url="https://youtu.be/WLz3_uVoeWg" %}
 
+## 三、功能說明
+
 {% hint style="info" %}
 菜單開啟熱鍵
 
 ### INS鍵：開啟 / 隱藏菜單
 {% endhint %}
 
-## 輔助介面翻譯圖
+### 輔助介面翻譯圖
 
 {% hint style="info" %}
 這邊是cs2的 戰地6還沒有開 目前拍不了 先參考一下下面的 之後我再更新戰地的版本上來
@@ -66,7 +72,7 @@ description: 教學請往下看
 
 沒有開過遊戲就先開FR輔助：會導致遊戲損毀 （<mark style="color:red;">需重開機 + 移除遊戲 + 重新啟動器，然後重裝遊戲</mark>）
 
-## 疑難排解
+## 四、常見問題
 
 ### 卡號輸入無效/無限輸入卡號
 
@@ -100,3 +106,7 @@ description: 教學請往下看
 
 \
 <br>
+
+## 五、取得協助
+
+[魚老闆官方 Discord 客服](https://discord.gg/PwTKZGyAcA)

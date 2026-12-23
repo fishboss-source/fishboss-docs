@@ -67,7 +67,7 @@ win鍵(搜尋) > 輸入cmd > 右鍵管理員運行 > 貼上以下指令 > 按ent
 
 </details>
 
-## <mark style="background-color:yellow;">開啟Discord遊戲嵌入介面功能</mark>
+### <mark style="background-color:yellow;">開啟Discord遊戲嵌入介面功能</mark>
 
 **Discord遊戲內嵌(開啟教學)：**[**https://reurl.cc/p53e9Q**](https://reurl.cc/p53e9Q)\
 **Discord桌面版下載(官方連結)：**[**https://reurl.cc/2EYRKr**](https://reurl.cc/2EYRKr)
@@ -84,15 +84,17 @@ win鍵(搜尋) > 輸入cmd > 右鍵管理員運行 > 貼上以下指令 > 按ent
 菜單預設快鍵 : INS鍵 (沒反應可以按看看DEL鍵)
 {% endhint %}
 
-## <mark style="background-color:yellow;">介面翻譯</mark>
+## 三、功能說明
+
+### <mark style="background-color:yellow;">介面翻譯</mark>
 
 <figure><img src="../.gitbook/assets/FR COD數據翻譯.jpg" alt=""><figcaption></figcaption></figure>
 
-## <mark style="background-color:yellow;">自瞄參數參考</mark>
+### <mark style="background-color:yellow;">自瞄參數參考</mark>
 
 <figure><img src="../.gitbook/assets/cod fr 參數.png" alt=""><figcaption></figcaption></figure>
 
-## 三、疑難排解
+## 四、常見問題
 
 ### 1.卡號輸入無效/無限輸入卡號
 
@@ -123,3 +125,7 @@ win鍵(搜尋) > 輸入cmd > 右鍵管理員運行 > 貼上以下指令 > 按ent
 1.只要電腦沒有重啟，效果都會在(<mark style="color:red;">關閉輔助=重啟電腦</mark>)
 
 2.如果輔助菜單叫不出來，嘗試<mark style="color:$danger;">更新Windows</mark>版本
+
+## 五、取得協助
+
+[魚老闆官方 Discord 客服](https://discord.gg/PwTKZGyAcA)
