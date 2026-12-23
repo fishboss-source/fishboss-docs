@@ -1,16 +1,23 @@
 ---
-description: 魚老闆輔助 · Windows 遠端協助
+description: Windows 遠端協助｜安裝 AskLink、提供連線資訊並等待客服連線。
 ---
 
 # 遠端協助教學｜AskLink
 
-需要客服幫你看電腦嗎？照下面 3 步準備就好。
+需要客服幫你看電腦時，依照這篇教學完成 AskLink 連線準備。
 
 **下載安裝 → 傳送 ID 和臨時密碼 → 等客服連線**
 
-## 1. 下載並開啟 AskLink
+## 開始前先準備
 
-##### [**點這裡前往 AskLink 官方下載頁**](https://www.asklink.com/zh-tw/download/personal)
+- 使用 Windows 電腦，並保持網路連線。
+- 先確認正在協助你的客服與私人聯繫管道。
+
+## 操作步驟
+
+### 1. 下載並開啟 AskLink
+
+[**前往 AskLink 官方下載頁**](https://www.asklink.com/zh-tw/download/personal)
 
 選擇 **Windows**，點選「立即下載」。下載完成後打開檔案，依畫面完成安裝，再開啟 AskLink。
 
@@ -22,13 +29,13 @@ description: 魚老闆輔助 · Windows 遠端協助
 
 打開下載的安裝檔，閱讀畫面上的條款，確認同意後勾選，再點「安裝」。
 
-<div align="left"><figure><img src="../../.gitbook/assets/image (734).png" alt="" width="477"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/image (734).png" alt="AskLink 官方安裝示範畫面" width="477"><figcaption></figcaption></figure></div>
 
 _官方示範圖可能顯示「連連控」或簡體中文，都是 AskLink；版本不同，畫面可能稍有差異。_
 
 </details>
 
-## 2. 把 ID 和臨時密碼傳給客服
+### 2. 把 ID 和臨時密碼傳給客服
 
 開啟左側的 **協助**，找到左半邊的 **協助我** 區塊。
 
@@ -37,13 +44,13 @@ _官方示範圖可能顯示「連連控」或簡體中文，都是 AskLink；�
 * **我的 ID**
 * **下方的臨時密碼**
 
-<figure><img src="../../.gitbook/assets/image (733).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (733).png" alt="AskLink 協助我區塊中的 ID 與臨時密碼位置"><figcaption></figcaption></figure>
 
 _上圖是官方示範，資訊已模糊處理。請傳你自己電腦顯示的內容，不要照抄圖片。_
 
 **不確定要傳哪裡？直接截圖整個 AskLink 視窗，私訊給客服就好。** 如果密碼顯示成圓點，先點旁邊的眼睛圖示，讓密碼顯示出來。
 
-## 3. 保持開啟，等客服連線
+### 3. 保持開啟，等客服連線
 
 ID 和密碼傳好後，**保持 AskLink 開著、電腦連著網路**，等客服連入。
 
@@ -51,7 +58,15 @@ ID 和密碼傳好後，**保持 AskLink 開著、電腦連著網路**，等客�
 
 **處理結束後，確認客服已中斷連線，再點臨時密碼旁的重新整理圖示，換一組新密碼。**
 
+## 完成確認
+
+- 已將自己的 ID 與目前的臨時密碼私訊給客服。
+- AskLink 保持開啟，電腦有網路且未進入睡眠。
+- 協助結束後，已確認連線中斷並更新臨時密碼。
+
 > ID 和臨時密碼只傳給你確認過的客服，不要貼到公開群組。遠端前，先關掉不想讓客服看到的私人視窗。
+
+## 遇到問題
 
 <details>
 
@@ -62,3 +77,9 @@ ID 和密碼傳好後，**保持 AskLink 開著、電腦連著網路**，等客�
 * 找不到密碼：把目前的 AskLink 畫面截圖私訊給客服，不用自己更改其他設定。
 
 </details>
+
+## 下一步
+
+仍無法連線時，把目前的畫面私訊給正在協助你的客服。
+
+[回教學中心](../../README.md) · [查看常見問題](README.md)
