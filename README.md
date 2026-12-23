@@ -4,23 +4,6 @@ description: 魚老闆 FishBoss 官方教學中心，提供一般電腦設定、
 
 # 魚老闆 FishBoss｜官方教學中心
 
-使用左側目錄或上方搜尋功能，即可查找需要的文件。
+使用左側目錄或搜尋功能查找教學。
 
-## 電腦設定教學
-
-* [電腦知識庫](computer-guides/README.md)
-* [如何查看 Windows 版本與電腦規格？](computer-guides/windows-version-and-specs.md)
-* [如何查看 Windows 磁碟剩餘空間？](computer-guides/windows-storage.md)
-* [BitLocker 復原金鑰備份與找回](computer-guides/bitlocker-recovery-key.md)
-* [WinRAR 安裝與解壓縮教學](instruction/faq/how-to-use-winrar.md)
-
-## 取得協助
-
-* [客服與售後服務](support/README.md)
-* [遠端協助注意事項｜AskLink](instruction/faq/remote-help.md)
-
-{% hint style="info" %}
-請透過官方管道聯繫客服，不要將帳號密碼、卡密或付款資訊公開在群組中。
-{% endhint %}
-
-[官方網站](https://fishboss.store/) ｜ [Discord 群組](https://discord.gg/PwTKZGyAcA)
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>電腦設定教學</strong></td><td>Windows、BIOS、驅動程式與網路設定</td><td><a href="computer-guides/README.md">computer-guides/README.md</a></td></tr><tr><td><strong>常用工具</strong></td><td>WinRAR 安裝與檔案解壓縮</td><td><a href="instruction/faq/how-to-use-winrar.md">instruction/faq/how-to-use-winrar.md</a></td></tr><tr><td><strong>官方網站</strong></td><td>前往 FishBoss 官方網站</td><td><a href="https://fishboss.store/">https://fishboss.store/</a></td></tr><tr><td><strong>取得協助</strong></td><td>客服入口與售後服務</td><td><a href="support/README.md">support/README.md</a></td></tr></tbody></table>

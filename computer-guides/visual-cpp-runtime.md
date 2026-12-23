@@ -22,6 +22,4 @@ description: 從 Microsoft 官方下載 Visual C++ Redistributable，處理合�
 
 開啟對應的安裝檔，依提示完成安裝；若已有相同的版本，可依安裝程式提供的選項修復，不需要先刪掉其他版本。
 
-{% hint style="info" %}
-套件架構需配合應用程式；64 位元 Windows 也可能需要 x86 套件才能執行 32 位元程式。不要從不明網站單獨下載 DLL 檔案。
-{% endhint %}
+64 位元 Windows 如需執行 32 位元程式，也可能需要 x86 套件。請依軟體需求選擇版本。
