@@ -3,6 +3,13 @@
 * [⚔️ 魚老闆輔助賣場網站™](https://fishboss.store/)
 * [🌏 魚老闆DC群組™](https://discord.gg/PwTKZGyAcA)
 
+## 電腦設定教學
+
+* [電腦知識庫](computer-guides/README.md)
+  * [如何查看 Windows 版本與電腦規格？](computer-guides/windows-version-and-specs.md)
+  * [如何查看 Windows 磁碟剩餘空間？](computer-guides/windows-storage.md)
+  * [如何備份與找回 BitLocker 復原金鑰？](computer-guides/bitlocker-recovery-key.md)
+
 ## 🚩 輔助前置作業 (通用) <a href="#instruction" id="instruction"></a>
 
 * [通用前置作業](README.md)
