@@ -3,15 +3,15 @@
 * [⚔️ 魚老闆輔助賣場網站™](https://fishboss.store/)
 * [🌏 魚老闆DC群組™](https://discord.gg/PwTKZGyAcA)
 
-## 🚩 輔助前置作業 (通用) <a href="#instruction" id="instruction"></a>
+## 開始使用與客服協助 <a href="#instruction" id="instruction"></a>
 
-* [通用前置作業](README.md)
+* [教學中心](README.md)
   * [特戰前置作業](instruction/preparation/te-zhan-qian-zhi-zuo-ye.md)
-  * [第一步-關閉防毒+安裝驅動](instruction/preparation/step1.md)
-  * [第二步-安裝必裝驅動](instruction/preparation/step2.md)
-  * [第二步-檢查系統資訊](instruction/preparation/step3.md)
-  * [第三步-輔助位置及狀態](instruction/preparation/di-san-bu-fu-zhu-wei-zhi-ji-zhuang-tai.md)
-* [常見問題(FAQ)](instruction/faq/README.md)
+  * [防毒與驅動設定（依產品需求）](instruction/preparation/step1.md)
+  * [安裝執行階段與驅動](instruction/preparation/step2.md)
+  * [檢查系統資訊](instruction/preparation/step3.md)
+  * [檔案放置與執行位置](instruction/preparation/di-san-bu-fu-zhu-wei-zhi-ji-zhuang-tai.md)
+* [常見問題與疑難排解](instruction/faq/README.md)
   * [虛擬化技術(VT)與HyperV技術](instruction/faq/xu-ni-hua-ji-shu-vt-yu-hyperv-ji-shu.md)
   * [TPM關閉教學](instruction/faq/tpm-guan-bi-jiao-xue.md)
   * [地區設定(簡體)](instruction/faq/changelanguage.md)
@@ -28,7 +28,7 @@
 
 * [\[PUBG\] ANC 輔助 | 高穩驅動款](pubg/pubg-anc-fu-zhu-gao-wen-qu-dong-kuan.md)
 
-## AI自瞄 <a href="#ai" id="ai"></a>
+## AI 工具 <a href="#ai" id="ai"></a>
 
 * [NANO AI 教學入口](ai/nano-ai-jiao-xue-ru-kou/README.md)
   * [\[1\]NANO 下載、安裝與授權登入](ai/nano-ai-jiao-xue-ru-kou/1nano-xia-zai-an-zhuang-yu-shou-quan-deng-ru.md)
@@ -43,15 +43,15 @@
   * [TOP AI 詳細參數調適教學](ai/top-ai-aimbot/config-tutorial.md)
   * [TOP AI 雙機功能使用教學](ai/top-ai-aimbot/top-ai-shuang-ji-gong-neng-shi-yong-jiao-xue.md)
 * [MAKCU  火爆客服保母級安裝教學](ai/makcu-huo-bao-ke-fu-bao-mu-ji-an-zhuang-jiao-xue.md)
-* [TOP AI 雙機功能使用教學](ai/top-ai-shuang-ji-gong-neng-shi-yong-jiao-xue.md)
+* [TOP AI 雙機功能使用教學（另一版本）](ai/top-ai-shuang-ji-gong-neng-shi-yong-jiao-xue.md)
 
-## VALORANT特戰英豪 <a href="#valorant" id="valorant"></a>
+## VALORANT 特戰英豪 <a href="#valorant" id="valorant"></a>
 
 * [\[特戰\] SNTL 私人輔助 | 可暴力 可演戲](valorant/sentinal-cheat.md)
 * [\[特戰\] SC換膚輔助](valorant/sc_skinchanger.md)
 * [\[特戰\] SMD輔助 移除反作弊 使用教學](valorant/valorant-smd-emulator-tutorial.md)
 
-## robrun 亡命狂奔 <a href="#robrun" id="robrun"></a>
+## Robrun 亡命狂奔 <a href="#robrun" id="robrun"></a>
 
 * [\[Robrun\] ANC 輔助 | 高穩驅動款](robrun/anc-cheat.md)
 
@@ -65,7 +65,7 @@
   * [Nvidia顯卡 前置作業](delta-force/anc-cheat/nvidia-xian-ka-qian-zhi-zuo-ye.md)
   * [AMD顯卡 前置作業](delta-force/anc-cheat/amd-xian-ka-qian-zhi-zuo-ye.md)
 
-## APEX英雄輔助 <a href="#apex" id="apex"></a>
+## APEX 英雄 <a href="#apex" id="apex"></a>
 
 * [\[APEX\] COLA 輔助下載與使用教學](apex/apex-cola-fu-zhu-xia-zai-yu-shi-yong-jiao-xue/README.md)
   * [COLA 常用功能與問題排解](apex/apex-cola-fu-zhu-xia-zai-yu-shi-yong-jiao-xue/cola-chang-yong-gong-neng-yu-wen-ti-pai-jie.md)
@@ -81,11 +81,11 @@
   * [藍屏](apex/ds/lan-ping.md)
 * [\[APEX\] NX輔助 | 極穩網頁菜單](apex/apex-nx-fu-zhu-ji-wen-wang-ye-cai-dan.md)
 
-## Roblox 輔助 / 外掛 <a href="#roblox" id="roblox"></a>
+## Roblox <a href="#roblox" id="roblox"></a>
 
 * [\[ROBLOX\] PJ 輔助 | 小白友善款](roblox/project-cheat.md)
 
-## CS2絕對武力2 <a href="#cs2" id="cs2"></a>
+## CS2 絕對武力 2 <a href="#cs2" id="cs2"></a>
 
 * [\[CS2\] MN輔助](cs2/mn-cheat.md)
 * [\[CS2\] PDT輔助](cs2/pdt-cheat.md)
@@ -94,7 +94,7 @@
   * [B版本](cs2/fr/b-ban-ben.md)
   * [輔助介面翻譯圖](cs2/fr/fu-zhu-jie-mian-fan-yi-tu.md)
 
-## RUST 腐蝕 | 輔助 / 外掛 <a href="#rust" id="rust"></a>
+## RUST 腐蝕 <a href="#rust" id="rust"></a>
 
 * [\[RUST\] ANC輔助](rust/anc-cheat/README.md)
   * [Nvidia顯卡 前置作業](rust/anc-cheat/nvidia-xian-ka-qian-zhi-zuo-ye.md)
@@ -106,7 +106,7 @@
 
 * [\[ＯＷ\] ANC 輔助 | 高穩驅動款](ow-dou-zhen-te-gong/anc-fu-zhu-gao-wen-qu-dong-kuan.md)
 
-## battlefield 戰地風雲系列 <a href="#battlefield" id="battlefield"></a>
+## Battlefield 戰地風雲 <a href="#battlefield" id="battlefield"></a>
 
 * [\[戰地\] ANC 輔助 | 高穩CP值款](battlefield/anc-cheat/README.md)
   * [Nvidia顯卡 前置作業](battlefield/anc-cheat/nvidia-xian-ka-qian-zhi-zuo-ye.md)
@@ -116,7 +116,7 @@
   * [問題解決方法](battlefield/ka-cheat/wen-ti-jie-jue-fang-fa.md)
   * [APEX殘留清理(封號可用)](battlefield/ka-cheat/cleanup.md)
 
-## COD決勝時刻 <a href="#cod" id="cod"></a>
+## COD 決勝時刻 <a href="#cod" id="cod"></a>
 
 * [\[COD\] KA 輔助](cod/cod-ka-fu-zhu.md)
 * [\[COD\] FR 輔助](cod/fr-cheat.md)
@@ -130,7 +130,7 @@
 
 * [神魔之塔助手 | AI 智能秒通關](moblie-game/shen-mo-zhi-ta-zhu-shou-ai-zhi-neng-miao-tong-guan.md)
 
-## 整備/停賣區
+## 舊版、整備與停賣教學
 
 * [\[DF 三角洲\] DFC 輔助 | 小白友善款](zheng-bei-ting-mai-qu/df-san-jiao-zhou-dfc-fu-zhu-xiao-bai-you-shan-kuan.md)
 * [\[特戰\] DZ 找色自瞄 (正式版)](zheng-bei-ting-mai-qu/dezl-cheat/README.md)
@@ -161,9 +161,6 @@
   * [使用教學](zheng-bei-ting-mai-qu/illumi/shi-yong-jiao-xue.md)
   * [建議參數](zheng-bei-ting-mai-qu/illumi/best_settings.md)
   * [疑難排解](zheng-bei-ting-mai-qu/illumi/yi-nan-pai-jie.md)
-* [Page](zheng-bei-ting-mai-qu/page/README.md)
-  * [\[程式名稱\] 教學指南](zheng-bei-ting-mai-qu/page/cheng-shi-ming-cheng-jiao-xue-zhi-nan.md)
-  * [\[遊戲名稱\] 輔助名稱](zheng-bei-ting-mai-qu/page/you-xi-ming-cheng-fu-zhu-ming-cheng.md)
 * [\[漫威\] UNI輔助](zheng-bei-ting-mai-qu/man-wei-uni-fu-zhu.md)
 * [\[三角洲\] KR輔助](zheng-bei-ting-mai-qu/san-jiao-zhou-kr-fu-zhu.md)
 * [DEZL 找色AI自瞄](zheng-bei-ting-mai-qu/dezl/README.md)
