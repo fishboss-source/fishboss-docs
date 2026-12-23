@@ -38,6 +38,7 @@
   * [AMD 顯示卡驅動程式安裝教學](computer-guides/amd-driver.md)
   * [Visual C++ 執行環境安裝教學](computer-guides/visual-cpp-runtime.md)
   * [Windows DNS 設定與還原教學](computer-guides/windows-dns.md)
+  * [Discord 遊戲嵌入介面設定教學](computer-guides/discord-overlay.md)
 
 ## 售後服務
 

@@ -31,3 +31,4 @@ description: Windows 電腦設定、BIOS、驅動程式、網路與常用工具�
 ## 常用工具
 
 * [WinRAR 安裝與解壓縮教學](../instruction/faq/how-to-use-winrar.md)
+* [Discord 遊戲嵌入介面設定教學](discord-overlay.md)
