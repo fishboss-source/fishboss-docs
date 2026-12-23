@@ -3,16 +3,9 @@
 * [⚔️ 魚老闆輔助賣場網站™](https://fishboss.store/)
 * [🌏 魚老闆DC群組™](https://discord.gg/PwTKZGyAcA)
 
-## 電腦設定教學
+## 教學中心 <a href="#instruction" id="instruction"></a>
 
-* [電腦知識庫](computer-guides/README.md)
-  * [如何查看 Windows 版本與電腦規格？](computer-guides/windows-version-and-specs.md)
-  * [如何查看 Windows 磁碟剩餘空間？](computer-guides/windows-storage.md)
-  * [如何備份與找回 BitLocker 復原金鑰？](computer-guides/bitlocker-recovery-key.md)
-
-## 🚩 輔助前置作業 (通用) <a href="#instruction" id="instruction"></a>
-
-* [通用前置作業](README.md)
+* [教學中心首頁](README.md)
   * [特戰前置作業](instruction/preparation/te-zhan-qian-zhi-zuo-ye.md)
   * [第一步-關閉防毒+安裝驅動](instruction/preparation/step1.md)
   * [第二步-安裝必裝驅動](instruction/preparation/step2.md)
@@ -30,6 +23,17 @@
   * [其他啟動/無效問題(詳細方法)](instruction/faq/qi-ta-qi-dong-wu-xiao-wen-ti-xiang-xi-fang-fa.md)
   * [WinRAR 安裝與解壓縮教學](instruction/faq/how-to-use-winrar.md)
   * [遠端協助教學｜AskLink](instruction/faq/remote-help.md)
+
+## 電腦設定教學
+
+* [電腦知識庫](computer-guides/README.md)
+  * [如何查看 Windows 版本與電腦規格？](computer-guides/windows-version-and-specs.md)
+  * [如何查看 Windows 磁碟剩餘空間？](computer-guides/windows-storage.md)
+  * [如何備份與找回 BitLocker 復原金鑰？](computer-guides/bitlocker-recovery-key.md)
+
+## 售後服務
+
+* [取得協助](support/README.md)
 
 ## PUBG
 
